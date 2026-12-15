@@ -1,0 +1,12 @@
+# Secrets & Credentials
+firmware/secrets.h
+secrets.h
+
+# Build & IDE Artifacts
+.pio/
+.vscode/
+*.bin
+*.elf
+*.map
+.DS_Store
+Thumbs.db
